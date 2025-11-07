@@ -1,5 +1,4 @@
 
-//const apiKey = "AIzaSyDnSkaX8QH4A2mgK5OfuwPzDRbVOyTOeec";
 // To run this code you need to install the following dependencies:
 // npm install @google/genai mime
 // npm install -D @types/node
@@ -7,10 +6,9 @@
  import {
   GoogleGenAI,
 } from '@google/genai';
-
-async function main(prompt) {
+ async function main(prompt) {
   const ai = new GoogleGenAI({
-    apiKey: "AIzaSyDnSkaX8QH4A2mgK5OfuwPzDRbVOyTOeec",
+    apiKey: import.meta.env.VITE_GEMINI_API_KEY,
   });
   const config = {
     thinkingConfig: {
